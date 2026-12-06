@@ -11,7 +11,7 @@ namespace Content.Shared.Localizations
 
         // If you want to change your codebase's language, do it here.
         // pt-BR start
-        private const string Culture = "pt-BR";
+        private const string Culture = "pt-BR"; //
         private const string FallbackCulture = "en-US";
         // pt-BR end
 
